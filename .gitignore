@@ -1,0 +1,10 @@
+.env
+docker/.env
+*.bak
+*.mdf
+*.ldf
+*.pfx
+*.key
+*.cer
+.vs/
+.DS_Store
