@@ -1,0 +1,22 @@
+INSERT INTO dbo.ETUDIANT (CNE, Nom, Prenom, Email, Filiere, AnneeEtude)
+VALUES
+    ('R130012345', N'El Amrani', N'Youssef', 'youssef.elamrani@etu.univ.ma', N'Informatique', 1),
+    ('R130012346', N'Benali', N'Salma', 'salma.benali@etu.univ.ma', N'Informatique', 2),
+    ('R130012347', N'Alaoui', N'Mehdi', 'mehdi.alaoui@etu.univ.ma', N'Génie Civil', 3),
+    ('R130012348', N'Tazi', N'Imane', 'imane.tazi@etu.univ.ma', N'Génie Électrique', 2),
+    ('R130012349', N'Fassi', N'Omar', 'omar.fassi@etu.univ.ma', N'Gestion', 1),
+    ('R130012350', N'Idrissi', N'Khadija', 'khadija.idrissi@etu.univ.ma', N'Économie', 3),
+    ('R130012351', N'Berrada', N'Anas', 'anas.berrada@etu.univ.ma', N'Informatique', 4),
+    ('R130012352', N'Chraibi', N'Lina', 'lina.chraibi@etu.univ.ma', N'Génie Mécanique', 5),
+    ('R130012353', N'Lahlou', N'Hamza', 'hamza.lahlou@etu.univ.ma', N'Réseaux et Télécoms', 3),
+    ('R130012354', N'Bennani', N'Sara', 'sara.bennani@etu.univ.ma', N'Gestion', 2),
+    ('R130012355', N'Saidi', N'Ayoub', 'ayoub.saidi@etu.univ.ma', N'Informatique', 5),
+    ('R130012356', N'Zniber', N'Nadia', 'nadia.zniber@etu.univ.ma', N'Droit', 1),
+    ('R130012357', N'Kettani', N'Reda', 'reda.kettani@etu.univ.ma', N'Génie Civil', 4),
+    ('R130012358', N'Memissi', N'Hajar', 'hajar.memissi@etu.univ.ma', N'Économie', 2),
+    ('R130012359', N'Ouazzani', N'Zakaria', 'zakaria.ouazzani@etu.univ.ma', N'Réseaux et Télécoms', 1),
+    ('R130012360', N'Haddad', N'Meryem', 'meryem.haddad@etu.univ.ma', N'Droit', 4),
+    ('R130012361', N'Naciri', N'Ilyas', NULL, N'Informatique', 3),
+    ('R130012362', N'Sebti', N'Rania', 'rania.sebti@etu.univ.ma', NULL, 1),
+    ('R130012363', N'Mansouri', N'Yassine', NULL, NULL, 2),
+    ('R130012364', N'El Fassi', N'Oumaima', 'oumaima.elfassi@etu.univ.ma', N'Génie Électrique', 5);

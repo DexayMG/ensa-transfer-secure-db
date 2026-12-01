@@ -1,0 +1,22 @@
+INSERT INTO dbo.DEMANDE_TRANSFERT (IdEtudiant, ENSA_Origine, ENSA_Destination, Motif, DateDemande, Statut)
+VALUES
+(9,  'ENSA Kénitra',     'ENSA Casablanca', 'Opportunités de stage dans la région',         '2026-09-11 16:40:00', 'En cours'),
+(5,  'ENSA Tanger',      'ENSA El Jadida',  'Raisons de santé',                             '2026-10-12 14:00:00', 'En cours'),
+(2,  'ENSA Marrakech',   'ENSA Agadir',     'Raisons de santé',                             '2026-09-03 10:30:00', 'Transmise'),
+(8,  'ENSA El Jadida',   'ENSA Tanger',     NULL,                                           '2026-10-20 15:10:00', 'Cloturee'),
+(1,  'ENSA El Jadida',   'ENSA Casablanca', 'Rapprochement familial',                       '2026-09-02 09:15:00', 'En attente'),
+(7,  'ENSA Tanger',      'ENSA El Jadida',  'Difficultés financières (logement)',           '2026-10-15 08:50:00', 'Refusee'),
+(10, 'ENSA Al Hoceima',  'ENSA Tanger',     'Raisons familiales',                           '2026-09-12 10:05:00', 'En attente'),
+(4,  'ENSA El Jadida',   'ENSA Tanger',     'Changement de domicile des parents',           '2026-10-09 10:45:00', 'Transmise'),
+(3,  'ENSA Tétouan',     'ENSA Tanger',     'Retour auprès de la famille',                  '2026-10-05 11:15:00', 'Transmise'),
+(6,  'ENSA Safi',        'ENSA El Jadida',  'Proximité du lieu de résidence familiale',     '2026-09-08 13:10:00', 'Cloturee'),
+(9,  'ENSA Tanger',      'ENSA El Jadida',  'Rapprochement conjugal',                       '2026-11-03 09:00:00', 'En attente'),
+(4,  'ENSA Fès',         'ENSA Kénitra',    'Difficultés financières (logement)',           '2026-09-05 14:20:00', 'Acceptee'),
+(2,  'ENSA Tanger',      'ENSA El Jadida',  'Rapprochement familial',                       '2026-10-08 09:20:00', 'En attente'),
+(1,  'ENSA Casablanca',  'ENSA Kénitra',    'Nouvelle demande après changement de situation','2026-10-01 09:30:00','En attente'),
+(8,  'ENSA Béni Mellal', 'ENSA Khouribga',  'Problèmes de transport quotidien',             '2026-09-10 09:00:00', 'Transmise'),
+(6,  'ENSA El Jadida',   'ENSA Tanger',     'Opportunités de stage dans la région',         '2026-10-14 11:30:00', 'Acceptee'),
+(3,  'ENSA Tanger',      'ENSA Tétouan',    'Changement de domicile des parents',           '2026-09-04 11:00:00', 'En cours'),
+(10, 'ENSA El Jadida',   'ENSA Tanger',     'Raisons familiales',                           '2026-11-05 13:25:00', 'En cours'),
+(5,  'ENSA Oujda',       'ENSA Fès',        'Rapprochement conjugal',                       '2026-09-06 08:45:00', 'Refusee'),
+(7,  'ENSA Agadir',      'ENSA Marrakech',  NULL,                                           '2026-09-09 15:00:00', 'En attente');

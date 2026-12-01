@@ -1,0 +1,4 @@
+UPDATE [ENSA-ELJADIDA].[DB_ENSA_ElJadida].dbo.DEMANDE_TRANSFERT
+SET Statut='Acceptee'
+WHERE IdDemande=1;
+GO
