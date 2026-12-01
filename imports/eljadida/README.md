@@ -20,11 +20,6 @@ Scripts are numbered; run them in order (each is re-runnable unless noted).
 - Folders `C:\Audit_ENSA_ElJadida\` (before 04) and `C:\ENSA\Backup\` (before 06).
 - Tanger's `DEMANDES_RECUES` table and Central's `SUIVI_ECHANGES` table must exist.
 
-## Things to verify with Nail
+## Things to verify
 - 07 and 08 were done in SSMS dialogs, so they are rebuilt from screenshots.
-  Ask him to confirm them with *Script > Script Action to New Query Window*.
-- All passwords and some host names are `<PLACEHOLDERS>`: fill in locally, never commit.
-
-## Evidence
-Put the PDF and screenshots in `docs/` only after hiding personal details
-(email address, machine name, IPs).
+- All passwords and some host names are `<PLACEHOLDERS>`: fill in locally.
